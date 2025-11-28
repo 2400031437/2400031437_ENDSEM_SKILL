@@ -1,0 +1,32 @@
+Question- 3
+
+Aim : To create a Remote Repository on GitHub and connect it tp origin 
+
+Program :
+
+
+1. Create a remote repository on GitHub
+
+=>Log in to GitHub → Click New Repository → Give a name.
+
+Keep it empty (no README).
+
+2. Connect your local project to GitHub
+
+Run these commands inside your local project folder:
+=>git init
+=>git add .
+=>git commit -m "Initial commit"
+=>git remote add origin https://github.com/2400031437/2400031437_ENDSEM_SKILL.git
+
+3. Push all local commits to remote
+
+=>git branch -M main
+=>git push -u origin main
+
+4. Clone the repository into a different folder
+
+=>git clone https://github.com/2400031437/2400031437_ENDSEM_SKILL.git
+
+
+->If files appear in the new folder, synchronization is done and it is correct.
